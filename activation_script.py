@@ -25,7 +25,7 @@ from importlib.util import spec_from_loader
 import requests
 
 
-REMOTE_URL = "https://sacha45454-png.github.io/remote-import-lab/rootserver"
+REMOTE_URL = "https://sacha45454-png.github.io/remote-import-lab"
 LOCAL_URL = "http://localhost:8000"
 
 
